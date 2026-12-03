@@ -1,0 +1,6 @@
+{
+  "name": "LUDO CLASSIC",
+  "description": "Classic Indian Ludo board game featuring a traditional symmetrical 15x15 Ludo board in a responsive portrait-oriented mobile interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

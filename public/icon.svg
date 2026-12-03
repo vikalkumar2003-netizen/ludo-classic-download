@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg-glow" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#152B5C" />
+      <stop offset="100%" stop-color="#08132B" />
+    </radialGradient>
+    <linearGradient id="gold-frame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="45%" stop-color="#EAB308" />
+      <stop offset="100%" stop-color="#A16207" />
+    </linearGradient>
+    <linearGradient id="star-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="100%" stop-color="#CA8A04" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed royal navy backdrop -->
+  <rect width="512" height="512" rx="96" fill="url(#bg-glow)" />
+
+  <!-- Outer gold board frame -->
+  <rect x="52" y="52" width="408" height="408" rx="84" fill="url(#gold-frame)" stroke="#FEF9C3" stroke-width="8" />
+  <rect x="80" y="80" width="352" height="352" rx="60" fill="#0F172A" />
+
+  <!-- Four classic Indian Ludo quadrants -->
+  <rect x="94" y="94" width="154" height="154" rx="34" fill="#E52421" />
+  <rect x="264" y="94" width="154" height="154" rx="34" fill="#1EA849" />
+  <rect x="94" y="264" width="154" height="154" rx="34" fill="#1E75E6" />
+  <rect x="264" y="264" width="154" height="154" rx="34" fill="#F7C600" />
+
+  <!-- Home base token medallions -->
+  <circle cx="171" cy="171" r="42" fill="#FFFFFF" fill-opacity="0.94" />
+  <circle cx="171" cy="171" r="23" fill="#E52421" />
+
+  <circle cx="341" cy="171" r="42" fill="#FFFFFF" fill-opacity="0.94" />
+  <circle cx="341" cy="171" r="23" fill="#1EA849" />
+
+  <circle cx="171" cy="341" r="42" fill="#FFFFFF" fill-opacity="0.94" />
+  <circle cx="171" cy="341" r="23" fill="#1E75E6" />
+
+  <circle cx="341" cy="341" r="42" fill="#FFFFFF" fill-opacity="0.94" />
+  <circle cx="341" cy="341" r="23" fill="#F7C600" />
+
+  <!-- Central white diamond + golden star -->
+  <polygon points="256,174 338,256 256,338 174,256" fill="#FFFDF5" stroke="#0F172A" stroke-width="10" stroke-linejoin="round" />
+  <path
+    d="M256 212l11.2 22.8 25.2 3.7-18.2 17.8 4.3 25.1L256 269.6l-22.5 11.8 4.3-25.1-18.2-17.8 25.2-3.7L256 212z"
+    fill="url(#star-gold)"
+    stroke="#854D0E"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+</svg>
